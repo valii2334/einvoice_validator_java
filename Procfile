@@ -1,0 +1,1 @@
+web: java -Xmx300m -XX:+UseSerialGC -jar validationtool.jar -s scenarios.xml -r . -D -H 0.0.0.0 -P $PORT -G -T 2
